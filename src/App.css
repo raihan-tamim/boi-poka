@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+a.active {
+  color: rgb(0, 255, 98);
+  font-weight: bold;
+
+}
